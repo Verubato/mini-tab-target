@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.5.4
+
+Updated for patch 12.1.7.
+
 ## 1.5.3
 
 Updated for patch 12.1.5.
